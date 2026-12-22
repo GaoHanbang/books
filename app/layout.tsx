@@ -7,7 +7,13 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://gaohanbang.github.io"),
   title: { default: "Books - Hanbang Gao", template: "%s - Hanbang Gao" },
   description: "Free interactive guides to robotics.",
-  icons: { icon: "/images/favicon.ico" }, // the icon of the main website
+  // The icon of the main website.
+  icons: {
+    icon: [
+      { url: "/images/favicon.ico", sizes: "32x32" },
+      { url: "/images/favicon.svg", type: "image/svg+xml" },
+    ],
+  },
   authors: [{ name: "Hanbang Gao", url: "https://gaohanbang.github.io" }],
 };
 
